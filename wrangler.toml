@@ -1,8 +1,8 @@
-﻿name = "jasna-ltx"
+name = "msinc-ltx-hub"
 compatibility_date = "2026-11-20"
 pages_build_output_dir = "."
 
 [[kv_namespaces]]
 binding = "LTX_KV"
-id = "fd98898b52a1476a82b815ff2e0cf6d8"
-preview_id = "3f268458897b4565a971a6f0d69a3848"
+id = "f15250a6af1d4516b306843733a35ddc"
+preview_id = "f15250a6af1d4516b306843733a35ddc"
